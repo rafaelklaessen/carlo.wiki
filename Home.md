@@ -51,7 +51,7 @@ import net.rk02.carlo.listeners.Listeners
 import net.rk02.carlo.listeners.Listeners._
 import net.rk02.carlo.listeners.CustomListeners
 ```
-Then, CustomListeners must be brought into scope by mixing the trait in:
+Then, the CustomListeners trait must be brought into scope by mixing it in:
 ```scala
 object MyApp extends App with CustomListeners {
   /* ... */
