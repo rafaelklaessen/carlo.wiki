@@ -58,6 +58,7 @@ object MyApp extends App with CustomListeners {
 }
 ```
 Now you can use the custom listeners (see below)
+
 **How to use advanced listeners**
 ```scala
 // Normal Firebase DatabaseReference
